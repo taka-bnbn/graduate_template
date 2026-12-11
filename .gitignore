@@ -9,3 +9,7 @@
 *.ind
 tmp.*
 *.pdf
+.DS_Store
+*.texappendix.tex
+*.fls
+*.fdb_latexmk
